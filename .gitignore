@@ -1,0 +1,20 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environnement & secrets
+.env
+*.local
+
+# Système (Windows)
+Thumbs.db
+Desktop.ini
